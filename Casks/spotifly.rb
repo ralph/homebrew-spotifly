@@ -1,6 +1,6 @@
 cask "spotifly" do
-  version "2.0.2"
-  sha256 "8bb6a20efc1c03547220e570ed99f145fe9c1f1ffd03c3b584a2493b49810887"
+  version "2.0.3"
+  sha256 "ee378affd3c13ad3d2252cea6d241deba32a2c9d73ecc4ce44fa52baab3549d8"
 
   url "https://github.com/ralph/Spotifly/releases/download/v#{version}/Spotifly-#{version}.zip"
   name "Spotifly"
