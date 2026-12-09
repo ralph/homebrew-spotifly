@@ -5,7 +5,7 @@ cask "spotifly" do
   url "https://github.com/ralph/Spotifly/releases/download/v#{version}/Spotifly-#{version}.zip"
   name "Spotifly"
   desc "Lightweight Spotify player for macOS"
-  homepage "https://github.com/ralph/homebrew-spotifly"
+  homepage "https://spotifly.saltybytes.de/"
 
   depends_on macos: :golden_gate
 
