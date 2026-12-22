@@ -5,6 +5,21 @@ All notable changes to Spotifly will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-22
+
+### Added
+- Search and your top tracks and artists can run on your own Spotify app: set it up in Settings → General → Your Own Spotify App
+
+### Changed
+- Your library and the album, artist and playlist pages come from Spotify's own services, which do not depend on the app's name
+- Artist pages show every release, not only the first 100
+
+### Fixed
+- A song that Spotify plays from another release shows as playing in its list, and its heart is right
+- A muted device shows as muted
+- The title of the playing song stays readable while its row is selected
+- The number of favorites follows the heart
+
 ## [2.0.3] - 2026-12-09
 
 ### Fixed
@@ -283,6 +298,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Favorites management
 - Native macOS app with Spotify Web API integration
 
+[2.1.0]: https://github.com/ralph/spotifly/releases/tag/v2.1.0
 [2.0.3]: https://github.com/ralph/spotifly/releases/tag/v2.0.3
 [2.0.2]: https://github.com/ralph/spotifly/releases/tag/v2.0.2
 [2.0.1]: https://github.com/ralph/spotifly/releases/tag/v2.0.1
