@@ -5,6 +5,19 @@ All notable changes to Spotifly will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] - 2026-12-30
+
+### Added
+- The command `spotifly` controls Spotifly from the terminal: play something by its name, search, set the volume, choose the device, and see what plays. Homebrew installs it, or set it up in Settings → Command Line
+
+### Changed
+- Spotifly runs on macOS 26 too
+- Long playlists open faster, and sorted lists respond faster
+
+### Fixed
+- Play starts the last song again after opening Spotifly, at the first click
+- The volume slider no longer jumps back to an earlier value
+
 ## [2.1.0] - 2026-12-22
 
 ### Added
@@ -304,6 +317,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Favorites management
 - Native macOS app with Spotify Web API integration
 
+[2.2.0]: https://github.com/ralph/spotifly/releases/tag/v2.2.0
 [2.1.0]: https://github.com/ralph/spotifly/releases/tag/v2.1.0
 [2.0.3]: https://github.com/ralph/spotifly/releases/tag/v2.0.3
 [2.0.2]: https://github.com/ralph/spotifly/releases/tag/v2.0.2
