@@ -11,6 +11,7 @@ cask "spotifly" do
   depends_on macos: :tahoe
 
   app "Spotifly.app"
+  binary "#{appdir}/Spotifly.app/Contents/Resources/spotifly"
 
   zap trash: [
     "~/Library/Application Support/Spotifly",
