@@ -7,9 +7,11 @@ cask "spotifly" do
   desc "Lightweight Spotify player for macOS"
   homepage "https://spotifly.saltybytes.de/"
 
-  depends_on macos: :golden_gate
+  depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Spotifly.app"
+  binary "#{appdir}/Spotifly.app/Contents/Resources/spotifly"
 
   zap trash: [
     "~/Library/Application Support/Spotifly",
